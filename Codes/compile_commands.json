@@ -1,74 +1,8 @@
 [
 {
-  "directory": "/home/inmove/nvme1/Learn/LearnOpenCV/Codes/build/Debug",
-  "command": "/usr/bin/c++  -I/usr/local/cuda-13.0/targets/x86_64-linux/include -I/home/inmove/nvme1/Learn/LearnOpenCV/Codes/include -isystem /home/inmove/.opt/opencv_cuda/include/opencv4 -g -std=c++17 -Wall -Wextra -Wpedantic -g -O0 -o CMakeFiles/MyOpenCVProject.dir/src/main.cpp.o -c /home/inmove/nvme1/Learn/LearnOpenCV/Codes/src/main.cpp",
-  "file": "/home/inmove/nvme1/Learn/LearnOpenCV/Codes/src/main.cpp",
-  "output": "CMakeFiles/MyOpenCVProject.dir/src/main.cpp.o"
-},
-{
-  "directory": "/home/inmove/nvme1/Learn/LearnOpenCV/Codes/build/Debug",
-  "command": "/usr/bin/c++  -I/usr/local/cuda-13.0/targets/x86_64-linux/include -I/home/inmove/nvme1/SourceCodes/googletest/googletest/include -I/home/inmove/nvme1/Learn/LearnOpenCV/Codes/include -isystem /home/inmove/.opt/opencv_cuda/include/opencv4 -g -std=c++17 -Wall -Wextra -Wpedantic -g -O0 -o CMakeFiles/LearnOpenCV_Test.dir/tests/main.cpp.o -c /home/inmove/nvme1/Learn/LearnOpenCV/Codes/tests/main.cpp",
-  "file": "/home/inmove/nvme1/Learn/LearnOpenCV/Codes/tests/main.cpp",
-  "output": "CMakeFiles/LearnOpenCV_Test.dir/tests/main.cpp.o"
-},
-{
-  "directory": "/home/inmove/nvme1/Learn/LearnOpenCV/Codes/build/Debug",
-  "command": "/usr/bin/c++  -I/usr/local/cuda-13.0/targets/x86_64-linux/include -I/home/inmove/nvme1/SourceCodes/googletest/googletest/include -I/home/inmove/nvme1/Learn/LearnOpenCV/Codes/include -isystem /home/inmove/.opt/opencv_cuda/include/opencv4 -g -std=c++17 -Wall -Wextra -Wpedantic -g -O0 -o CMakeFiles/LearnOpenCV_Test.dir/tests/AppendX_Qt_Support.cc.o -c /home/inmove/nvme1/Learn/LearnOpenCV/Codes/tests/AppendX_Qt_Support.cc",
-  "file": "/home/inmove/nvme1/Learn/LearnOpenCV/Codes/tests/AppendX_Qt_Support.cc",
-  "output": "CMakeFiles/LearnOpenCV_Test.dir/tests/AppendX_Qt_Support.cc.o"
-},
-{
-  "directory": "/home/inmove/nvme1/Learn/LearnOpenCV/Codes/build/Debug",
-  "command": "/usr/bin/c++  -I/usr/local/cuda-13.0/targets/x86_64-linux/include -I/home/inmove/nvme1/SourceCodes/googletest/googletest/include -I/home/inmove/nvme1/Learn/LearnOpenCV/Codes/include -isystem /home/inmove/.opt/opencv_cuda/include/opencv4 -g -std=c++17 -Wall -Wextra -Wpedantic -g -O0 -o CMakeFiles/LearnOpenCV_Test.dir/tests/CH1_basic_operation.cc.o -c /home/inmove/nvme1/Learn/LearnOpenCV/Codes/tests/CH1_basic_operation.cc",
-  "file": "/home/inmove/nvme1/Learn/LearnOpenCV/Codes/tests/CH1_basic_operation.cc",
-  "output": "CMakeFiles/LearnOpenCV_Test.dir/tests/CH1_basic_operation.cc.o"
-},
-{
-  "directory": "/home/inmove/nvme1/Learn/LearnOpenCV/Codes/build/Debug",
-  "command": "/usr/bin/c++  -I/usr/local/cuda-13.0/targets/x86_64-linux/include -I/home/inmove/nvme1/SourceCodes/googletest/googletest/include -I/home/inmove/nvme1/Learn/LearnOpenCV/Codes/include -isystem /home/inmove/.opt/opencv_cuda/include/opencv4 -g -std=c++17 -Wall -Wextra -Wpedantic -g -O0 -o CMakeFiles/LearnOpenCV_Test.dir/tests/CH2_basic_mat.cc.o -c /home/inmove/nvme1/Learn/LearnOpenCV/Codes/tests/CH2_basic_mat.cc",
-  "file": "/home/inmove/nvme1/Learn/LearnOpenCV/Codes/tests/CH2_basic_mat.cc",
-  "output": "CMakeFiles/LearnOpenCV_Test.dir/tests/CH2_basic_mat.cc.o"
-},
-{
-  "directory": "/home/inmove/nvme1/Learn/LearnOpenCV/Codes/build/Debug",
-  "command": "/usr/bin/c++  -I/usr/local/cuda-13.0/targets/x86_64-linux/include -I/home/inmove/nvme1/SourceCodes/googletest/googletest/include -I/home/inmove/nvme1/Learn/LearnOpenCV/Codes/include -isystem /home/inmove/.opt/opencv_cuda/include/opencv4 -g -std=c++17 -Wall -Wextra -Wpedantic -g -O0 -o CMakeFiles/LearnOpenCV_Test.dir/tests/CH4_histrogram.cc.o -c /home/inmove/nvme1/Learn/LearnOpenCV/Codes/tests/CH4_histrogram.cc",
-  "file": "/home/inmove/nvme1/Learn/LearnOpenCV/Codes/tests/CH4_histrogram.cc",
-  "output": "CMakeFiles/LearnOpenCV_Test.dir/tests/CH4_histrogram.cc.o"
-},
-{
-  "directory": "/home/inmove/nvme1/Learn/LearnOpenCV/Codes/build/Debug",
-  "command": "/usr/bin/c++  -I/usr/local/cuda-13.0/targets/x86_64-linux/include -I/home/inmove/nvme1/SourceCodes/googletest/googletest/include -I/home/inmove/nvme1/Learn/LearnOpenCV/Codes/include -isystem /home/inmove/.opt/opencv_cuda/include/opencv4 -g -std=c++17 -Wall -Wextra -Wpedantic -g -O0 -o CMakeFiles/LearnOpenCV_Test.dir/tests/CH5_convolution.cc.o -c /home/inmove/nvme1/Learn/LearnOpenCV/Codes/tests/CH5_convolution.cc",
-  "file": "/home/inmove/nvme1/Learn/LearnOpenCV/Codes/tests/CH5_convolution.cc",
-  "output": "CMakeFiles/LearnOpenCV_Test.dir/tests/CH5_convolution.cc.o"
-},
-{
-  "directory": "/home/inmove/nvme1/Learn/LearnOpenCV/Codes/build/Debug",
-  "command": "/usr/bin/c++  -I/usr/local/cuda-13.0/targets/x86_64-linux/include -I/home/inmove/nvme1/SourceCodes/googletest/googletest/include -I/home/inmove/nvme1/Learn/LearnOpenCV/Codes/include -isystem /home/inmove/.opt/opencv_cuda/include/opencv4 -g -std=c++17 -Wall -Wextra -Wpedantic -g -O0 -o CMakeFiles/LearnOpenCV_Test.dir/tests/CH6_binary_image.cc.o -c /home/inmove/nvme1/Learn/LearnOpenCV/Codes/tests/CH6_binary_image.cc",
-  "file": "/home/inmove/nvme1/Learn/LearnOpenCV/Codes/tests/CH6_binary_image.cc",
-  "output": "CMakeFiles/LearnOpenCV_Test.dir/tests/CH6_binary_image.cc.o"
-},
-{
-  "directory": "/home/inmove/nvme1/Learn/LearnOpenCV/Codes/build/Debug",
-  "command": "/usr/bin/c++  -I/usr/local/cuda-13.0/targets/x86_64-linux/include -I/home/inmove/nvme1/SourceCodes/googletest/googletest/include -I/home/inmove/nvme1/Learn/LearnOpenCV/Codes/include -isystem /home/inmove/.opt/opencv_cuda/include/opencv4 -g -std=c++17 -Wall -Wextra -Wpedantic -g -O0 -o CMakeFiles/LearnOpenCV_Test.dir/tests/CH7_binary_analysis.cc.o -c /home/inmove/nvme1/Learn/LearnOpenCV/Codes/tests/CH7_binary_analysis.cc",
-  "file": "/home/inmove/nvme1/Learn/LearnOpenCV/Codes/tests/CH7_binary_analysis.cc",
-  "output": "CMakeFiles/LearnOpenCV_Test.dir/tests/CH7_binary_analysis.cc.o"
-},
-{
-  "directory": "/home/inmove/nvme1/Learn/LearnOpenCV/Codes/build/Debug",
-  "command": "/usr/bin/c++  -I/usr/local/cuda-13.0/targets/x86_64-linux/include -I/home/inmove/nvme1/SourceCodes/googletest/googletest/include -I/home/inmove/nvme1/Learn/LearnOpenCV/Codes/include -isystem /home/inmove/.opt/opencv_cuda/include/opencv4 -g -std=c++17 -Wall -Wextra -Wpedantic -g -O0 -o CMakeFiles/LearnOpenCV_Test.dir/tests/CH8_morphology.cc.o -c /home/inmove/nvme1/Learn/LearnOpenCV/Codes/tests/CH8_morphology.cc",
-  "file": "/home/inmove/nvme1/Learn/LearnOpenCV/Codes/tests/CH8_morphology.cc",
-  "output": "CMakeFiles/LearnOpenCV_Test.dir/tests/CH8_morphology.cc.o"
-},
-{
-  "directory": "/home/inmove/nvme1/Learn/LearnOpenCV/Codes/build/Debug",
-  "command": "/usr/bin/c++  -I/usr/local/cuda-13.0/targets/x86_64-linux/include -I/home/inmove/nvme1/SourceCodes/googletest/googletest/include -I/home/inmove/nvme1/Learn/LearnOpenCV/Codes/include -isystem /home/inmove/.opt/opencv_cuda/include/opencv4 -g -std=c++17 -Wall -Wextra -Wpedantic -g -O0 -o CMakeFiles/LearnOpenCV_Test.dir/tests/noise_image_test.cc.o -c /home/inmove/nvme1/Learn/LearnOpenCV/Codes/tests/noise_image_test.cc",
-  "file": "/home/inmove/nvme1/Learn/LearnOpenCV/Codes/tests/noise_image_test.cc",
-  "output": "CMakeFiles/LearnOpenCV_Test.dir/tests/noise_image_test.cc.o"
-},
-{
-  "directory": "/home/inmove/nvme1/Learn/LearnOpenCV/Codes/build/Debug",
-  "command": "/usr/bin/c++  -I/usr/local/cuda-13.0/targets/x86_64-linux/include -I/home/inmove/nvme1/SourceCodes/googletest/googletest/include -I/home/inmove/nvme1/Learn/LearnOpenCV/Codes/include -isystem /home/inmove/.opt/opencv_cuda/include/opencv4 -g -std=c++17 -Wall -Wextra -Wpedantic -g -O0 -o CMakeFiles/LearnOpenCV_Test.dir/tests/tester.cc.o -c /home/inmove/nvme1/Learn/LearnOpenCV/Codes/tests/tester.cc",
-  "file": "/home/inmove/nvme1/Learn/LearnOpenCV/Codes/tests/tester.cc",
-  "output": "CMakeFiles/LearnOpenCV_Test.dir/tests/tester.cc.o"
+  "directory": "/home/inmove/nvme1/Learn/LearnCPPCuda/Codes/build",
+  "command": "/usr/bin/c++  -I/usr/local/cuda-13.0/targets/x86_64-linux/include -I/home/inmove/nvme1/Learn/LearnCPPCuda/Codes/include -isystem /home/inmove/.opt/opencv_cuda/include/opencv4 -std=c++23 -Wall -Wextra -Wpedantic -o CMakeFiles/CPPCuda.dir/src/main.cpp.o -c /home/inmove/nvme1/Learn/LearnCPPCuda/Codes/src/main.cpp",
+  "file": "/home/inmove/nvme1/Learn/LearnCPPCuda/Codes/src/main.cpp",
+  "output": "CMakeFiles/CPPCuda.dir/src/main.cpp.o"
 }
 ]

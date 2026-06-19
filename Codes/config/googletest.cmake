@@ -2,7 +2,7 @@ enable_testing()
 
 # add_definitions(-DUNIT_TEST)
 
-set(TEST_NAME "LearnOpenCV_Test")
+set(TEST_NAME "LearnCPPCuda_Test")
 
 message(STATUS "Add ${TEST_NAME} googletest success")
 
@@ -20,7 +20,7 @@ target_include_directories(${TEST_NAME} PRIVATE "${GTEST_SOURCE_DIR}/googletest/
 target_include_directories(${TEST_NAME} PRIVATE ${PROJECT_SOURCE_DIR}/include)
 
 # ========== 链接库 ==========
-target_link_libraries(${TEST_NAME} 
+target_link_libraries(${TEST_NAME}
     PRIVATE
     gtest_main      # GoogleTest 主函数
     gtest           # GoogleTest 核心库
