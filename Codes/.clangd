@@ -1,0 +1,26 @@
+# 全局：移除 nvcc 专有参数，clangd 无法识别
+CompileFlags:
+  Remove:
+    - "--options-file*"
+    - "-forward-unknown-to-host-compiler"
+    - "--generate-code=*"
+
+---
+
+# Chapter_5_Kernels.cc：使用 Clang CUDA 模式替代 nvcc
+If:
+  PathMatch: .*_cuda\.cc$
+CompileFlags:
+  Add:
+    - "-x"
+    - "cuda"
+    - "--cuda-path=/usr/local/cuda-13.0"
+    - "--no-cuda-version-check"
+    - "-I/usr/local/cuda-13.0/include"
+    - "-I/usr/local/cuda-13.0/include/cccl"
+    - "-I/home/inmove/nvme1/Learn/LearnCPPCuda/Codes/include"
+    - "-I/home/inmove/nvme1/SourceCodes/googletest/googletest/include"
+    - "-isystem"
+    - "/home/inmove/.opt/opencv_cuda/include/opencv4"
+  Remove:
+    - "-x"

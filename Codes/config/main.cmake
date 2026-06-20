@@ -1,5 +1,7 @@
 message(STATUS "Add ${PROJECT_NAME} main success")
 file(GLOB_RECURSE SOURCES "src/*.cc")
+# 排除测试相关文件（依赖 gtest，仅用于测试 target）
+list(FILTER SOURCES EXCLUDE REGEX "tester\\.cc$")
 
 # 添加可执行文件
 add_executable(${PROJECT_NAME} ${SOURCES} src/main.cpp)

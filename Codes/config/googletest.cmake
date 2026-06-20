@@ -10,6 +10,10 @@ file(GLOB_RECURSE SRC_LIST CONFIGURE_DEPENDS ${CMAKE_CURRENT_SOURCE_DIR}/src/*.c
 file(GLOB_RECURSE TEST_SRC_LIST CONFIGURE_DEPENDS ${CMAKE_CURRENT_SOURCE_DIR}/tests/*.cc)
 
 
+# 收集 CUDA 测试文件（*_cuda.cc）并标记为 CUDA 源文件
+file(GLOB CUDA_TEST_SRCS CONFIGURE_DEPENDS ${CMAKE_CURRENT_SOURCE_DIR}/tests/*_cuda.cc)
+set_source_files_properties(${CUDA_TEST_SRCS} PROPERTIES LANGUAGE CUDA)
+
 # 将源代码添加到此项目的可执行文件。
 add_executable (${TEST_NAME} tests/main.cpp ${SRC_LIST} ${TEST_SRC_LIST})
 
@@ -25,6 +29,7 @@ target_link_libraries(${TEST_NAME}
     gtest_main      # GoogleTest 主函数
     gtest           # GoogleTest 核心库
     ${OpenCV_LIBS}  # OpenCV 库
+    CUDA::cudart    # CUDA 运行时
 )
 
 # 在添加可执行文件后，添加测试发现
