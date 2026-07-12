@@ -4,6 +4,7 @@
  */
 
 #include "tester.h"
+#include <cstdio>
 #include <thrust/copy.h>
 #include <thrust/count.h>
 #include <thrust/device_vector.h>
@@ -107,6 +108,29 @@ TEST_F(Tester, ThrustCount) {
 
   std::cout << "Positive count: " << positive_count << "\n";
   EXPECT_EQ(positive_count, 2);
+}
+
+TEST_F(Tester, GetCUDAInfoTester) {
+  // 有几个GPU
+  int deviceCount = 0;
+  cudaGetDeviceCount(&deviceCount);
+  if (deviceCount == 0) {
+    return;
+  }
+  std::cout << "cuda Get Device Count: " << deviceCount << " \n";
+  int dev = 0; // 使用第一个GPU
+  int driverVersion = 0;
+  int runtimeVersion = 0;
+  cudaSetDevice(dev);
+  cudaDeviceProp deviceProp;
+  cudaGetDeviceProperties(&deviceProp, dev);
+  printf("Device %d: '%s' \n", dev, deviceProp.name);
+
+  cudaDriverGetVersion(&driverVersion);
+  cudaRuntimeGetVersion(&runtimeVersion);
+  printf("    CUDA Driver Version / Runtime Version   %d.%d / %d.%d\n",
+         driverVersion / 1000, (driverVersion % 1000) / 10,
+         runtimeVersion / 1000, (runtimeVersion % 1000) / 10);
 }
 
 } // namespace cvtest::tester
