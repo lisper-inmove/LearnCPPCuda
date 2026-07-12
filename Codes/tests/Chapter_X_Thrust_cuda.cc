@@ -4,19 +4,18 @@
  */
 
 #include "tester.h"
-#include <thrust/device_vector.h>
-#include <thrust/host_vector.h>
-#include <thrust/sort.h>
-#include <thrust/reduce.h>
-#include <thrust/transform.h>
-#include <thrust/sequence.h>
-#include <thrust/fill.h>
 #include <thrust/copy.h>
 #include <thrust/count.h>
+#include <thrust/device_vector.h>
 #include <thrust/execution_policy.h>
+#include <thrust/fill.h>
 #include <thrust/functional.h>
+#include <thrust/host_vector.h>
+#include <thrust/reduce.h>
+#include <thrust/sequence.h>
+#include <thrust/sort.h>
+#include <thrust/transform.h>
 
-#include <cmath>
 #include <iostream>
 
 namespace cvtest::tester {
@@ -62,8 +61,8 @@ TEST_F(Tester, ThrustSort) {
 TEST_F(Tester, ThrustReduce) {
   thrust::device_vector<float> d_vec(1000, 1.0f);
 
-  float sum = thrust::reduce(d_vec.begin(), d_vec.end(), 0.0f,
-                              thrust::plus<float>());
+  float sum =
+      thrust::reduce(d_vec.begin(), d_vec.end(), 0.0f, thrust::plus<float>());
 
   std::cout << "Sum of 1000 ones: " << sum << "\n";
   EXPECT_FLOAT_EQ(sum, 1000.0f);
@@ -103,8 +102,8 @@ TEST_F(Tester, ThrustSequenceAndFill) {
 TEST_F(Tester, ThrustCount) {
   thrust::device_vector<float> d_vec = {-1.0f, 2.0f, -3.0f, 4.0f, 0.0f};
 
-  int positive_count = thrust::count_if(d_vec.begin(), d_vec.end(),
-                                         is_positive());
+  int positive_count =
+      thrust::count_if(d_vec.begin(), d_vec.end(), is_positive());
 
   std::cout << "Positive count: " << positive_count << "\n";
   EXPECT_EQ(positive_count, 2);

@@ -1,32 +1,8 @@
 [
 {
-  "directory": "/home/inmove/nvme1/Learn/LearnCPPCuda/Codes/build/Debug",
-  "command": "/usr/bin/c++  -I/usr/local/cuda-13.0/targets/x86_64-linux/include -I/home/inmove/nvme1/Learn/LearnCPPCuda/Codes/include -isystem /home/inmove/.opt/opencv_cuda/include/opencv4 -g -std=c++23 -Wall -Wextra -Wpedantic -g -O0 -o CMakeFiles/CPPCuda.dir/src/main.cpp.o -c /home/inmove/nvme1/Learn/LearnCPPCuda/Codes/src/main.cpp",
+  "directory": "/home/inmove/nvme1/Learn/LearnCPPCuda/Codes/build",
+  "command": "/usr/bin/c++  -I/usr/local/cuda-13.0/targets/x86_64-linux/include -I/home/inmove/nvme1/Learn/LearnCPPCuda/Codes/include -isystem /home/inmove/.opt/opencv_cuda/include/opencv4 -std=c++23 -Wall -Wextra -Wpedantic -o CMakeFiles/CPPCuda.dir/src/main.cpp.o -c /home/inmove/nvme1/Learn/LearnCPPCuda/Codes/src/main.cpp",
   "file": "/home/inmove/nvme1/Learn/LearnCPPCuda/Codes/src/main.cpp",
   "output": "CMakeFiles/CPPCuda.dir/src/main.cpp.o"
-},
-{
-  "directory": "/home/inmove/nvme1/Learn/LearnCPPCuda/Codes/build/Debug",
-  "command": "/usr/bin/c++  -I/home/inmove/nvme1/SourceCodes/googletest/googletest/include -I/home/inmove/nvme1/Learn/LearnCPPCuda/Codes/include -isystem /home/inmove/.opt/opencv_cuda/include/opencv4 -isystem /usr/local/cuda-13.0/targets/x86_64-linux/include -g -std=c++23 -Wall -Wextra -Wpedantic -g -O0 -o CMakeFiles/LearnCPPCuda_Test.dir/tests/main.cpp.o -c /home/inmove/nvme1/Learn/LearnCPPCuda/Codes/tests/main.cpp",
-  "file": "/home/inmove/nvme1/Learn/LearnCPPCuda/Codes/tests/main.cpp",
-  "output": "CMakeFiles/LearnCPPCuda_Test.dir/tests/main.cpp.o"
-},
-{
-  "directory": "/home/inmove/nvme1/Learn/LearnCPPCuda/Codes/build/Debug",
-  "command": "/usr/bin/c++  -I/home/inmove/nvme1/SourceCodes/googletest/googletest/include -I/home/inmove/nvme1/Learn/LearnCPPCuda/Codes/include -isystem /home/inmove/.opt/opencv_cuda/include/opencv4 -isystem /usr/local/cuda-13.0/targets/x86_64-linux/include -g -std=c++23 -Wall -Wextra -Wpedantic -g -O0 -o CMakeFiles/LearnCPPCuda_Test.dir/src/tester.cc.o -c /home/inmove/nvme1/Learn/LearnCPPCuda/Codes/src/tester.cc",
-  "file": "/home/inmove/nvme1/Learn/LearnCPPCuda/Codes/src/tester.cc",
-  "output": "CMakeFiles/LearnCPPCuda_Test.dir/src/tester.cc.o"
-},
-{
-  "directory": "/home/inmove/nvme1/Learn/LearnCPPCuda/Codes/build/Debug",
-  "command": "/usr/local/cuda-13.0/bin/nvcc -forward-unknown-to-host-compiler  --options-file CMakeFiles/LearnCPPCuda_Test.dir/includes_CUDA.rsp -I/usr/local/cuda-13.0/include -g -std=c++20 \"--generate-code=arch=compute_120,code=[compute_120,sm_120]\" -Wall -Wextra -Wpedantic -g -O0 -x cu -c /home/inmove/nvme1/Learn/LearnCPPCuda/Codes/tests/CUDA_Info_cuda.cc -o CMakeFiles/LearnCPPCuda_Test.dir/tests/CUDA_Info_cuda.cc.o",
-  "file": "/home/inmove/nvme1/Learn/LearnCPPCuda/Codes/tests/CUDA_Info_cuda.cc",
-  "output": "CMakeFiles/LearnCPPCuda_Test.dir/tests/CUDA_Info_cuda.cc.o"
-},
-{
-  "directory": "/home/inmove/nvme1/Learn/LearnCPPCuda/Codes/build/Debug",
-  "command": "/usr/local/cuda-13.0/bin/nvcc -forward-unknown-to-host-compiler  --options-file CMakeFiles/LearnCPPCuda_Test.dir/includes_CUDA.rsp -I/usr/local/cuda-13.0/include -g -std=c++20 \"--generate-code=arch=compute_120,code=[compute_120,sm_120]\" -Wall -Wextra -Wpedantic -g -O0 -x cu -c /home/inmove/nvme1/Learn/LearnCPPCuda/Codes/tests/Chapter_5_Kernels_cuda.cc -o CMakeFiles/LearnCPPCuda_Test.dir/tests/Chapter_5_Kernels_cuda.cc.o",
-  "file": "/home/inmove/nvme1/Learn/LearnCPPCuda/Codes/tests/Chapter_5_Kernels_cuda.cc",
-  "output": "CMakeFiles/LearnCPPCuda_Test.dir/tests/Chapter_5_Kernels_cuda.cc.o"
 }
 ]

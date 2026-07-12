@@ -7,7 +7,7 @@ CompileFlags:
 
 ---
 
-# Chapter_5_Kernels.cc：使用 Clang CUDA 模式替代 nvcc
+# *_cuda.cc：使用 Clang CUDA 模式替代 nvcc
 If:
   PathMatch: .*_cuda\.cc$
 CompileFlags:
@@ -17,10 +17,38 @@ CompileFlags:
     - "--cuda-path=/usr/local/cuda-13.0"
     - "--no-cuda-version-check"
     - "-I/usr/local/cuda-13.0/include"
+    - "-I/home/inmove/nvme1/Learn/LearnCPPCuda/Codes/.clangd_stubs"
     - "-I/usr/local/cuda-13.0/include/cccl"
+    - "-ferror-limit=0"
     - "-I/home/inmove/nvme1/Learn/LearnCPPCuda/Codes/include"
     - "-I/home/inmove/nvme1/SourceCodes/googletest/googletest/include"
     - "-isystem"
     - "/home/inmove/.opt/opencv_cuda/include/opencv4"
   Remove:
     - "-x"
+# clangd -x cuda 模式会产生两类假阳诊断:
+# ① CCCL 模板解析失败 → 级联导致 device_vector/host_vector 类型不完整
+# ② GPU device 编译通行 (nvptx64) 无法访问 host 端 std::cout/string 等
+# 抑制这些不可避免的假阳诊断，只保留用户代码中真正有用的 clangd 提示。
+# 真实编译错误由 nvcc 保证捕获，clangd 仅提供辅助补全/跳转。
+Diagnostics:
+  Suppress:
+    # CCCL 模板误报 (CUDA 13.0 CCCL)
+    - template_arg_list_different_arity
+    - nested_name_spec_non_tag
+    - template_instantiate_undefined
+    - typename_nested_not_found
+    # CCCL 级联 + GPU device mode host-symbol 假阳
+    - no_member
+    - no_member_suggest
+    - no_member_template_suggest
+    - ovl_no_viable_function_in_call
+    - ovl_no_viable_function_in_init
+    - ovl_no_oper
+    - typecheck_nonviable_condition
+    - typecheck_invalid_operands
+    - init_conversion_failed
+    # 防止 Cascading 诊断因 fatal_too_many_errors 被截断
+    - fatal_too_many_errors
+  ClangTidy:
+    Remove: "*"
